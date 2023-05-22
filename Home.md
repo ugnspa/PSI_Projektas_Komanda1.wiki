@@ -147,8 +147,11 @@ Nuėję į šį puslapį galite pasikeisti kiek prekių gali matyti vienam pusla
 
 Norėdami matyti prekes pagal konkretų prekių tipą galite su pelyte užvesti ant “categories” tekstinio mygtuko, turėtumėte matyti visus išvardintus prekių tipus, paspauskite ant norimos prekės tipo.
 
+![image](https://github.com/ugnspa/PSI_Projektas_Komanda1/assets/25864361/420de42a-34f6-4e12-8903-be68853d06e4)
+
 6.3 Neseniai žiūrėtų prekių peržiūra
 
 Norėdami matyti neseniai peržiūrėtas prekes galite nueiti į prekių peržiūra naudodamiesi 6.1 arba 6.2 punktu. Apačioje turėtumėte matyti 5 naujausias prekes, kurias jūs žiūrėjote.
 
+![image](https://github.com/ugnspa/PSI_Projektas_Komanda1/assets/25864361/d996e2f4-af30-4278-b5e7-26747dccc4c6)
 
