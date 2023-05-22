@@ -1,9 +1,9 @@
 Welcome to the PSI_Projektas_Komanda1 wiki!
-1. # Registracija ir prisijungimas
+# 1. Registracija ir prisijungimas
 
 Norint naudotis visomis elektroninės parduotuvės funkcijomis, turite užsiregistruoti ir prisijungti prie savo paskyros. Štai kaip tai padaryti:
 
-1.1 ## Registracija
+## 1.1 Registracija
 
 Atidarykite mūsų parduotuvės pagrindinį puslapį.
 Paspauskite ant “Account” logotipo.
