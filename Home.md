@@ -92,7 +92,7 @@ Paspauskite "Filter” mygtuką, kad atnaujintumėte prekių sąrašą.
 Jei nesate tikri ką norite pirkti, galite pažiūrėti mūsų siūlomų prekių asortimentą.
 6.1 Visų prekių peržiūra
 Norėdami peržiūrėti visas mūsų siūlomas prekes paspauskite ant “Store” tekstinio mygtuko.
-Nuėje į šį puslapį galite pasikeisti kiek prekių gali matyti vienam puslapyje paspausdami ant “Items per page” mygtuko su nurodytu prekių skaičiumi.
+Nuėję į šį puslapį galite pasikeisti kiek prekių gali matyti vienam puslapyje paspausdami ant “Items per page” mygtuko su nurodytu prekių skaičiumi.
 
 6.2 Prekių peržiūra pagal tipą
 Norėdami matyti prekes pagal konkretų prekių tipą galite su pelyte užvesti ant “categories” tekstinio mygtuko, turėtumėte matyti visus išvardintus prekių tipus, paspauskite ant norimos prekės tipo.
